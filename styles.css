@@ -2,14 +2,18 @@
 
 /* Imported Fonts */
 @font-face {
-    font-family:"Gravitas One";
-    src: url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Gravitas+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+    font-family:"Fredoka";
+    src: 
+    local("Fredoka"),
+    url("fonts/Fredoka/fredoka.ttf");
     font-style: normal;
 }
 
 @font-face {
-    font-family: "helvetica-neue-lt-pro";
-    src: url("https://use.typekit.net/kxq0kzg.css");
+    font-family: "Gravitas One";
+    src: 
+    local("Gravitas One"),
+    url("fonts/Gravitas_One/GravitasOne-Regular.ttf");
     font-style: normal;
 }
 /* CSS Reset */
@@ -21,6 +25,7 @@
 
   body {
     margin-inline: 0;
+
   }
 
 /*ROOT*/
@@ -41,11 +46,10 @@
         --heading-one: "Gravitas One", serif; 
         --h1-weight: 400;
         
-        --subhead-and-body: "helvetica-neue-lt-pro", sans-serif;
+        --subhead-and-body: "Fredoka", sans-serif;
+        --body-weight: 350;
    
         --h2-weight: 700;
-        
-        --body-weight: 300;
             
         --font-style: normal;
 
@@ -203,6 +207,7 @@
      .hero picture {
         display: block;
         min-inline-size: 0;
+        max-width: fit-content;
 
      }
 
@@ -218,10 +223,13 @@
      
     .work-grid figure {
       min-inline-size: 0;
-      max-width: none;
+      width: 100%;
+      max-width: 550px;
+      height: auto;
       min-width: 20rem;
       margin: 0;
       padding: var(--more-space);
+      padding-top: 0;
       background-color: var(--hero-card-nav);
       border-radius: var(--radius);
       outline: 2px solid var(--text-color);
@@ -239,6 +247,11 @@
       block-size: auto;
       margin: 0;
 
+    }
+
+    .work-grid a {
+        border: none;
+        background-color: transparent;
     }
 
 
@@ -333,6 +346,11 @@
 
     }
 
+    .work-grid a:hover {
+        background-color: transparent;
+        border: none;
+    }
+
     a:active {
         color: purple;
 
@@ -384,7 +402,7 @@
     display: flex;
     flex-flow: column-reverse;
     gap: clamp(var(--more-space), var(--more-space), var(--more-space));
-   
+ 
   }
 }
 

@@ -374,7 +374,7 @@
 
     .contact-mode, .card {
        background-color: white;
-       break-inside: auto;
+       break-inside: avoid;
 
     }
 }

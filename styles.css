@@ -1,0 +1,419 @@
+/* CSS by Athena O'Brien */
+
+/* Imported Fonts */
+@font-face {
+    font-family:"Gravitas One";
+    src: url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Gravitas+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "helvetica-neue-lt-pro";
+    src: url("https://use.typekit.net/kxq0kzg.css");
+    font-style: normal;
+}
+/* CSS Reset */
+ *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin-inline: 0;
+  }
+
+/*ROOT*/
+
+:root {
+        --background-color: #ede6d3;
+        --text-color: #000000;
+        --header-footer-buttons: #FFA30D;
+        --hero-card-nav:#3AB055;
+
+        --radius: 25px;
+
+        --more-space: 1rem;
+        --less-space: 0.5rem;
+
+        --on-focus: 2px solid var(--text-color);
+
+        --heading-one: "Gravitas One", serif; 
+        --h1-weight: 400;
+        
+        --subhead-and-body: "helvetica-neue-lt-pro", sans-serif;
+   
+        --h2-weight: 700;
+        
+        --body-weight: 300;
+            
+        --font-style: normal;
+
+
+    }
+
+/* Global Styles - Mobile First */
+@layer base, layout, components, utilities, states, overrides, print;
+
+@layer base {
+    body {
+        margin-inline: 0 auto;
+        margin-block: 0 auto;
+        background-color: var(--background-color);
+
+    }
+
+    header {
+        background-color: var(--header-footer-buttons);
+
+    }
+
+    main {
+        align-content: center;
+    }
+
+    
+    nav {
+        display: flex;
+        padding-block: var(--more-space);
+        
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        gap: var(--less-space);
+        margin-block: var(--more-space);
+        margin-inline: var(--more-space);
+        justify-content: center;
+
+    }
+
+    nav a {
+        font-family: var(--subhead-and-body);
+    }
+    
+    h1 {
+        color: var(--text-color);
+        font-family: var(--heading-one);
+        font-weight: var(--h1-weight);
+        font-style: var(--font-style);
+        font-size: clamp(2em, 2.5vw, 2.5em);
+        
+    }
+
+    h2 {
+        color: var(--text-color);
+        font-family: var(--subhead-and-body);
+        font-weight: var(--h2-weight);
+        font-style: var(--font-style);
+        font-size: clamp(1.5em, 2.5vw, 2em);
+    }
+
+     p {
+        font-family: var(--subhead-and-body);
+        font-weight: var(--body-weight);
+        margin-inline-start: var(--more-space);
+        font-size: clamp(1em, 2.5vw, 2em);
+    }
+
+    a {
+        font-family: var(--subhead-and-body);
+        font-weight: var(--body-weight);
+        color: var(--text-color);
+        text-decoration: none;
+
+        background-color: var(--hero-card-nav);
+        border-radius: var(--radius);
+
+        padding-inline: var(--more-space);
+        padding-block: var(--less-space);
+        font-size: clamp(1em, 2.5vw, 2em);
+
+    }
+
+    figcaption {
+        font-family: var(--subhead-and-body);
+        font-weight: var(--body-weight);
+        padding-block: var(--less-space);
+        padding-inline: var(--less-space);
+        font-size: clamp(1em, 2.5vw, 1.5em);
+        
+        
+    }
+
+    footer {
+        background-color: var(--header-footer-buttons);
+        padding-inline: var(--less-space);
+        padding-block: var(--less-space);
+    
+    }
+
+    small {
+        font-family: var(--subhead-and-body);
+        font-size: clamp(0.5em, 2.5vw, 0.75em);
+        font-style: italic;
+
+    }
+
+}
+
+@layer layout {
+    .grid-wrap {
+      inline-size: min(100% - 3rem, 70rem);
+      margin-inline: auto;
+    }
+
+   .work-grid, .contact-grid, .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(50rem, 100%), 1fr));
+        gap: clamp(1rem, 2.5vw, 36rem);
+
+     }
+
+     .work-grid {
+        margin-block-end: 1rem;
+     }
+
+}
+
+@layer components {
+    .hero-wrap {
+        container-type: inline-size;
+        inline-size: min(100% - 2rem, 50rem);
+        margin-inline: auto;
+
+    }
+
+    .hero {
+        display: grid;
+        margin: 0 auto;
+        grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+        gap: clamp(var(--more-space), var(--more-space), var(--more-space));
+        padding-block: var(--more-space);
+        background-color: var(--hero-card-nav);
+        border-radius: var(--radius);
+        color: var(--background-color);
+        justify-items: center;
+        inline-size: 100%;
+
+     }
+
+     .hero picture {
+        display: block;
+        min-inline-size: 0;
+
+     }
+
+     .hero img {
+        display: block;
+        max-inline-size: 100%;
+        block-size: auto;
+        padding-block: var(--less-space);
+        padding-inline: var(--less-space);
+        margin: 0 auto;
+
+     }
+     
+    .work-grid figure {
+      min-inline-size: 0;
+      max-width: none;
+      min-width: 20rem;
+      margin: 0;
+      padding: var(--more-space);
+      background-color: var(--hero-card-nav);
+      border-radius: var(--radius);
+      outline: 2px solid var(--text-color);
+    
+    }
+
+    .work-grid picture {
+      display: block;
+    
+    }
+
+    .work-grid figure img {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+      margin: 0;
+
+    }
+
+
+    .skills{
+        list-style-position: inside;
+    }
+
+    .skills li {
+        list-style-type: square;
+        font-family: var(--subhead-and-body);
+        font-weight: var(--body-weight);
+        font-size: clamp(1em, 2.5vw, 2em);
+     
+    }
+
+
+     .card {
+        background-color: var(--hero-card-nav);
+        border-radius: var(--radius);
+        padding-block: var(--more-space);
+        padding-inline: var(--more-space);
+        margin-block: var(--less-space);
+        margin-inline: var(--less-space);
+        font-size: clamp(1em, 2.5vw, 1.5em);
+        min-width: 20rem;
+
+     }
+
+     .contact-mode {
+       --contact-mode-flow: column-reverse;
+
+        background-color: var(--hero-card-nav);
+        border-radius: var(--radius);
+        padding-block: var(--more-space);
+        padding-inline: var(--more-space);
+        margin-block: var(--more-space);
+        margin-inline: var(--more-space);
+        display: flex;
+        flex-direction: var(--contact-mode-flow);
+
+     }
+
+     .contact-img {
+        padding-block: var(--more-space);
+        margin-block: var(--more-space);
+        border-radius: 50%;
+        background-color: var(--background-color);
+
+    }
+
+     .button a {
+        background-color: var(--header-footer-buttons);
+        padding-block: var(--more-space);
+        border-radius: var(--radius);
+        color: var(--text-color);
+        font-size: clamp(1em, 2.5vw, 2em);
+
+     }
+
+     a:focus {
+        outline: var(--on-focus);
+     }
+}
+
+@layer utilities {
+
+    .block-text {
+        margin-inline: 5rem;
+        margin-block: 2rem;
+        line-height: 200%;
+
+    }
+
+    .center-text {
+        text-align: center;
+
+    }
+
+    .smaller-block-text {
+        margin-inline: 2.5rem;
+        margin-block: var(--less-space);
+        line-height: 200%;
+    }
+
+
+}
+
+@layer states {
+     a:hover{
+        background-color: var(--background-color);
+        color: var(--text-color);
+
+    }
+
+    a:active {
+        color: purple;
+
+    }
+
+    figure img:hover {
+        transform: scale(1.1);
+    }
+
+    nav ul li a[aria-current="page"] {
+       background-color: red;   
+        
+    }
+
+    header a:focus-visible {
+        outline: var(--on-focus);
+        
+    }
+
+
+}
+
+@layer overrides {
+
+}
+
+/*support and preference queries*/
+
+@media (prefers-contrast: custom) {
+    body {
+        background-color: #ffffff;
+        color: var(--text-color);
+    }
+
+    header, footer {
+        background-color: #ffffff;
+
+    }
+
+    .contact-mode, .card {
+       background-color: white;
+       break-inside: auto;
+
+    }
+}
+
+@supports not (display: grid) {
+    .figure {
+    display: flex;
+    flex-flow: column-reverse;
+    gap: clamp(var(--more-space), var(--more-space), var(--more-space));
+   
+  }
+}
+
+/*media queries print*/
+
+@media print {
+    body {
+        background-color: #ffffff;
+        color: var(--text-color);
+    }
+
+    header, footer {
+        visibility: hidden;
+        display: none;
+
+    }
+
+    .contact-mode, .card {
+       background-color: white;
+       break-inside: auto;
+
+    }
+
+    figure {
+        outline: none;
+        break-inside: auto;
+    }
+
+
+
+}
+

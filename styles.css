@@ -206,7 +206,7 @@
         margin: 0 auto;
         grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
         gap: clamp(var(--more-space), var(--more-space), var(--more-space));
-        padding-block: var(--more-space);
+        padding-block: var(--less-space);
         background-color: var(--hero-card-nav);
         border-radius: var(--radius);
         color: var(--background-color);

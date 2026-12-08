@@ -215,15 +215,10 @@
 
      }
 
-     .hero picture {
-        display: block;
-        min-inline-size: 0;
-        max-width: fit-content;
-
-     }
-
+    
      .hero img {
         display: block;
+        min-inline-size: 0;
         max-inline-size: 100%;
         block-size: auto;
         padding-block: var(--less-space);

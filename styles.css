@@ -10,10 +10,10 @@
 }
 
 @font-face {
-    font-family: "Gravitas One";
+    font-family: "Rock Salt";
     src: 
-    local("Gravitas One"),
-    url("fonts/Gravitas_One/GravitasOne-Regular.ttf");
+    local("Rock Salt"),
+    url("fonts/Rock_Salt/RockSalt-Regular.ttf");
     font-style: normal;
 }
 /* CSS Reset */
@@ -43,7 +43,7 @@
 
         --on-focus: 2px solid var(--text-color);
 
-        --heading-one: "Gravitas One", serif; 
+        --heading-one: "Rock Salt", serif; 
         --h1-weight: 400;
         
         --subhead-and-body: "Fredoka", sans-serif;

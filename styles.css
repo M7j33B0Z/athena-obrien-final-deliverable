@@ -11,10 +11,10 @@
 }
 
 @font-face {
-    font-family: "Rock Salt";
+    font-family: "Special Elite";
     src: 
-    local("Rock Salt"),
-    url("fonts/Rock_Salt/RockSalt-Regular.ttf");
+    local("Special Elite"),
+    url("fonts/Special_Elite/SpecialElite-Regular.ttf");
     font-style: normal;
     font-display: optional;
 }
@@ -45,7 +45,7 @@
 
         --on-focus: 2px solid var(--text-color);
 
-        --heading-one: "Rock Salt", serif; 
+        --heading-one: "Special Elite", serif; 
         --h1-weight: 400;
         
         --subhead-and-body: "Fredoka", sans-serif;

@@ -30,10 +30,15 @@ On my resume page, my print preview had a white background and black text. The n
 On my contact page, my print preview had a white background and black text. The nav was hidden, along with the header and footer, and the only colored items on this page were my placeholders, which will become SVGs. This is acceptable because it will print in grayscale and because of its small size, it will not use too much ink.
 
 ## Responsive Layout Evidence (Module 3: Responsive Layout Systems Build) 
+### Subgrid Justification
+I did not include a subgrid. I do not currently have enough content on my pages to justify a subgrid. However, I might add one later when I write out content for my resume page, if I need to reorganize the written content.
+
+### Testing evidence
+I tested my website at 200-450px width, 450-750px width, and 750-1080px width, and at various zoom levels in Firefox and Chrome. I used Silktide and manual tabbing to check my focus order. Silktide verified that the computer was reading the focus order correctly, and manual tabbing showed me that the focus commands were still working. To test my user preference, I changed my contrast settings in Firefox. To test my fallback condition, I wrote a fallback condition to replace display grid, and then toggled display: grid off in Firefox.
 
 ## Media/Typography Evidence (Module 4: Media and Typography Optimization Build)
 ### Optimization Notes
-1	The layout shift risk has changed to involve all of my responsive images. I think that they should be slightly smaller at their largest, or they risk impacting the website loading speed.							
+1	The layout shift risk has changed to involve all of my responsive images. I think that they should be slightly smaller at their largest, or they risk impacting the website loading speed.						
 2	I could also optimize my text. Depending on the amount of content I add to my website instead of the placeholder text, this may cause a layout disruption.
 3 I need to address accessibility concerns raised by the text contrast errors being flagged in Silktide, however, this is a low priority issue because it does not impact the actual layout of the website.
 
@@ -204,9 +209,23 @@ Native HTML (spelling errors across all pages due to filler text, which will be 
 
 ## Discoverability Evidence (Module 6: Discoverability and Structured Content Package)
 
-# Release evidence: validation, broken-link checks, responsive regression checks, accessibility spot checks, performance diagnostic, compatibility notes, and known limitations.
+# Release evidence: 
+## Validation
+## broken-link checks, 
+## responsive regression checks,
+## accessibility spot checks, 
+## performance diagnostic, 
+## compatibility notes, 
+## and known limitations.
 
-# Technical defense: concise written or recorded explanation of what you built, why it fits the audience/task, what you tested, what you fixed, and what remains limited.
+# Technical defense: 
+I built a portfolio website so that potential employers and clients could view my work and learn about me. The purpose of this site is so that potential employers and clients have access to my work and my resume, and to demonstrate my abilities so that I can get hired. This site fits that audience and task because it contains an about me section on the "home" page, a "work" page that displays examples of my work and describes what tools I used to make them, a "resume" page that allows users to read a brief version of my resume, and a "contact" page that allows users to get in touch with me through professional channels. 
+
+## What I Tested
+
+## What I Fixed
+
+## Limitations
 
 # AI disclosure: document meaningful AI use, what you accepted/rejected, and how you verified final work.
 I used AI occasionally throughout this course, mainly to "check my work" and ensure that I was meeting assignment requirements. Below are my module-specific disclosures.
@@ -226,9 +245,6 @@ I did not use AI to complete this portion of the assignment.
 ## (Module 6: Discoverability and Structured Content Package)
 I did not use AI to complete this portion of the assignment.
 
-
 ## AI DISCLOSURE FOR FINAL DELIVERABLE
-I used AI to check for missing
-
-
+I used AI to perform a final troubleshooting check to ensure that I had not missed any outstanding errors, best practices, or assignment components.
 

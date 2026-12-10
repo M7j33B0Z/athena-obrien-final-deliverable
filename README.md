@@ -1,5 +1,7 @@
-# Release Checklist Sprint
-CSS and HTML for Module 7: Practice: Release Checklist Sprint
+# Final Deliverable
+CSS and HTML for Module 7: Final Deliverable
+
+
 
 
 # AI Disclosure:

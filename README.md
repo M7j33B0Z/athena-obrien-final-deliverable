@@ -213,7 +213,10 @@ Native HTML (spelling errors across all pages due to filler text, which will be 
 ## Validation
 I validated my HTML and CSS Files using WC3 Validation. All four of my files were valid.
 ## Broken-link checks
-I opened all of my external links in both Firefox and Chrome to ensure that they were linked correctly. This included clicking on my images, opening my flipbook, e-mail and contact links, and navigating my website using the nav links. I found no errors.
+I opened all of my external links in both Firefox and Chrome to ensure that they were linked correctly. This included clicking on my images, opening my flipbook, e-mail and contact links, and navigating my website using the nav links. 
+### Findings
++ One of my work page image links (the magazine photo) was broken.
+
 ## Responsive regression checks
 To test my site's responsiveness, I checked it at different widths in Firefox and Chrome. My breakpoints (revised since the planning package) are 400px, 750px, and 1080px. I chose these new breakpoints because they are small, medium, and large, and screens smaller than 400px width are unlikely to be used in this context as the portfolio images become too small to be viewed properly.
 
@@ -237,17 +240,23 @@ I ran a performance check in Lighthouse. My pages all scored 100%, except for my
 ## Compatibility notes 
 
 ## Known limitations
++ The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.)  
 
 # Technical defense: 
 I built a portfolio website so that potential employers and clients could view my work and learn about me. The purpose of this site is so that potential employers and clients have access to my work and my resume, and to demonstrate my abilities so that I can get hired. This site fits that audience and task because it contains an about me section on the "home" page, a "work" page that displays examples of my work and describes what tools I used to make them, a "resume" page that allows users to read a brief version of my resume, and a "contact" page that allows users to get in touch with me through professional channels. 
 
 ## What I Tested
-I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps, repeating my tests from module 5. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I validated my HTML and CSS. My HTML and CSS are valid.
+I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps, repeating my tests from module 5. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I tested my I validated my HTML and CSS. My HTML and CSS are valid.
+
+### Findings 
++ During my accessibility tests, I found that some of my alt text on my work page could be a little bit more specific.
 
 In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. According to Google Rich Results, my structured data was missing two optional fields (license and acquireLicensePage), which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
 
 ## What I Fixed
-+ 
++ I made changed the alt text on my expressive typography. Instead of just putting, "This is a graphic representation of the word smear/near/prickly/warped" I added a more specific description, incorporating the fact that it was black text on a white background.
++ I changed the explicit image dimensions on the images on my index page and my work page to reduce download size. I made them slightly smaller, to match more closely with the responsive sizes.
++ I fixed the broken image link on my work page.
 
 ## Limitations
 The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.) 

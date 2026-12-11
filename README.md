@@ -251,7 +251,7 @@ I ran a performance check in Lighthouse. My pages all scored 100%, except for my
 ## Compatibility notes 
 
 ## Known limitations
-+ The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.)  
++ The remaining limitation of my site is that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.)  
 
 # Technical defense: 
 I built a portfolio website so that potential employers and clients could view my work and learn about me. The purpose of this site is so that potential employers and clients have access to my work and my resume, and to demonstrate my abilities so that I can get hired. This site fits that audience and task because it contains an about me section on the "home" page, a "work" page that displays examples of my work and describes what tools I used to make them, a "resume" page that allows users to read a brief version of my resume, and a "contact" page that allows users to get in touch with me through professional channels. 
@@ -270,8 +270,8 @@ In addition, I used Schema.org and the Google Rich Results test to verify that m
 + I fixed the broken image link on my work page.
 
 ## Limitations
-The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.) 
-Another limitation I would like to address is 
++ My website cannot be viewed below 400px width, because adding more breakpoints was out of scope.
++ The fallback I have in place for display:grid does not work as intended. This issue has been deferred for further testing, so this website remains limited for those on devices that do not support display:grid.
 
 # AI disclosure: document meaningful AI use, what you accepted/rejected, and how you verified final work.
 I used AI on one deliverable during this course,  to "check my work" and ensure that I was meeting assignment requirements. Below are my module-specific disclosures.

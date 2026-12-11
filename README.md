@@ -34,7 +34,7 @@ On my contact page, my print preview had a white background and black text. The 
 I did not include a subgrid. I do not currently have enough content on my pages to justify a subgrid. However, I might add one later when I write out content for my resume page, if I need to reorganize the written content.
 
 ### Testing evidence
-I tested my website at 200-450px width, 450-750px width, and 750-1080px width, and at various zoom levels in Firefox and Chrome. I used Silktide and manual tabbing to check my focus order. Silktide verified that the computer was reading the focus order correctly, and manual tabbing showed me that the focus commands were still working. To test my user preference, I changed my contrast settings in Firefox. To test my fallback condition, I wrote a fallback condition to replace display grid, and then toggled display: grid off in Firefox.
+I tested my website at 200-450px width, 450-750px width, and 750-1080px width, and at various zoom levels (200%-500%). I did not observe any layout shifts or issues, and the site behaved as expected at all breakpoints. I used Silktide and manual tabbing to check my focus order. Silktide verified that the computer was reading the focus order correctly, and manual tabbing showed me that the focus commands were still working. To test my user preference, I changed my contrast settings in Firefox. To test my fallback condition, I wrote a fallback condition to replace display grid, and then toggled display: grid off in Firefox. The fallback condition affected the content and prevented the layout from breaking totally. I added a "custom" contrast preference and tested this by switch my settings to prefer high-contrast. My website successfully adjusted, displaying stripped, black and white content that was still legible even without color.
 
 ## Media/Typography Evidence (Module 4: Media and Typography Optimization Build)
 ### Optimization Notes
@@ -208,6 +208,17 @@ Native HTML on the Resume Page ("Section Lacks Heading" warnings for lines 23 an
 Native HTML (spelling errors across all pages due to filler text, which will be replaced.); Index Page title, which must match website name; image links, when they are added; email link when it is replaced; fallback links (once font display error is addressed); 
 
 ## Discoverability Evidence (Module 6: Discoverability and Structured Content Package)
+### Canonical, robots, and sitemap notes
+Canonical URLs can be applied now, because I have published this page for testing purposes. I will not be using robots at all, because I want my site to be accessible to potential clients and employers, and I do want my content to appear on google. I will not be creating a sitemap, because my site is very small and mostly consists of internal links. In addition, these internal links all connect to each other.
+
+### Structured Data
+I applied structured data to the images on my work page, because I want my work to potentially lead users to my site. I did not apply it to any of my other content, because the other three pages on my site are text-based, and do not fit into any of the categories suggested for structured data on Google Search Central.
+
+### Image Discoverability / Validation Evidence
+The images on my work page with structured data passed validation checks on Schema.org and the Google Rich Results test. The HTML files containing images were found to be valid with WC3 Validation.
+
+### Ranking-Claim Limits 
+The evidence does not show whether the images on my work page will actually appear in Google search results, though they do contain structured data that should theoretically do so. The evidence also does not show that my site would be highly ranked in a general search, since there is no guarantee that metadata leads to a high search ranking.
 
 # Release evidence: 
 ## Validation

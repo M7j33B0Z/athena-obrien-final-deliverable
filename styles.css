@@ -182,22 +182,14 @@
       margin-inline: auto;
     }
 
-    .contact-grid {
+    .contact-grid, .work-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(25rem, 100%), 1fr));
         gap: clamp(1rem, 2.5vw, 36rem);
         justify-items: center;
+        padding-bottom: var(--less-space);
 
      }
-
-     .work-grid {
-        margin-bottom: var(--more-space);
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
-        gap: clamp(1rem, 3.75vw, 36rem);
-        justify-items: center;
-     }
-
 
      .card-grid {
         display: grid;
@@ -210,6 +202,12 @@
 }
 
 @layer components {
+   img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
     .hero-wrap {
         container-type: inline-size;
         inline-size: min(100% - 2rem, 50rem);
@@ -253,7 +251,6 @@
       padding-left: var(--more-space);
       padding-right: var(--more-space);
       padding-top: 0;
-      padding-bottom: 0.5;
       background-color: var(--hero-card-nav);
       border-radius: var(--radius);
       outline: 2px solid var(--text-color);
@@ -266,7 +263,6 @@
     }
 
     .work-grid figure img {
-      display: block;
       inline-size: 100%;
       block-size: auto;
       margin: 0;

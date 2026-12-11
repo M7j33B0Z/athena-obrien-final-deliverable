@@ -267,12 +267,13 @@ In addition, I used Schema.org and the Google Rich Results test to verify that m
 
 ## What I Fixed
 + I changed the alt text on my expressive typography. Instead of just putting, "This is a graphic representation of the word smear/near/prickly/warped" I added a more specific description, incorporating the fact that it was black text on a white background.
-+ I changed the explicit image dimensions on the images on my index page and my work page to reduce download size. I made them slightly smaller, to match more closely with the responsive sizes.
++ I changed the explicit image dimensions on the images on my index page and my work page to reduce download size. I made them slightly smaller, to match more closely with the responsive sizes, however a retest showed that this did not remediate the error. I am deferring this issue, as I would prefer to keep the current quality of my images and not have to resort to compressing them.
 + I fixed the broken image link on my work page.
 
 ## Limitations
 + My website cannot be viewed below 400px width, because adding more breakpoints was out of scope.
 + The fallback I have in place for display:grid does not work as intended. This issue has been deferred for further testing, so this website remains limited for those on devices that do not support display:grid.
++ Lastly, Lighthouse scores are inconsistent when it comes to issues based around image download size. Fully addressing this issue is out of scope, but my website appears to run correctly and is not experiencing visible layout shift as a result of this issue, so it has been deferred.
 
 # AI disclosure: document meaningful AI use, what you accepted/rejected, and how you verified final work.
 I used AI on one deliverable during this course,  to "check my work" and ensure that I was meeting assignment requirements. Below are my module-specific disclosures.
@@ -295,4 +296,4 @@ I did not use AI to complete this portion of the assignment.
 ## AI DISCLOSURE FOR FINAL DELIVERABLE
 I used AI to perform a final troubleshooting check to ensure that I had not missed any outstanding errors, best practices, or assignment components.
 
-No additional errors were suggested, though some "corrections appeared." These corrections were out of scope and reached beyond the contents of this course, so I decided not to address them.
+No additional errors were suggested, though some "corrections" appeared. These corrections were out of scope and reached beyond the contents of this course, so I decided not to address them, except for the note that margin-block and margin-inline did not take 0 auto as a value. I checked this in the MDN (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/margin-block) and noted that 0 auto fails in the MDN sandbox and is not listed as an option for margin-block and other similar properties. So, I switched my body property to margin instead.

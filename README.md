@@ -23,9 +23,9 @@ In both browsers, I used "ctrl + p" to generate a print preview of each page.
 
 On my index page, my print preview had a white background and black text. The nav was hidden, along with the header and footer, and the only colored item on this page was my hero image. This is acceptable because it will print in grayscale and because of its small size, it will not use too much ink.
 
-On my work page, my print preview had a white background and black text. The nav was hidden, along with the header and footer, and the backgrounds behind the images had been removed. Each <figcaption> remained with its designated figure. The images appeared in color.
+On my work page, my print preview had a white background and black text. The nav was hidden, along with the header and footer, and the backgrounds behind the images had been removed. Each figcaption remained with its designated figure. The images appeared in color.
 
-On my resume page, my print preview had a white background and black text. The nav was hidden, along with the header and footer. Some of my content was broken up by overflowing, but I will repair this with break-inside.
+On my resume page, my print preview had a white background and black text. The nav was hidden, along with the header and footer. Some of my content was broken up by overflowing, but I will repair this with break-inside: avoid.
 
 On my contact page, my print preview had a white background and black text. The nav was hidden, along with the header and footer, and the only colored items on this page were my placeholders, which will become SVGs. This is acceptable because it will print in grayscale and because of its small size, it will not use too much ink.
 
@@ -34,7 +34,7 @@ On my contact page, my print preview had a white background and black text. The 
 I did not include a subgrid. I do not currently have enough content on my pages to justify a subgrid. However, I might add one later when I write out content for my resume page, if I need to reorganize the written content.
 
 ### Testing evidence
-I tested my website at 200-450px width, 450-750px width, and 750-1080px width, and at various zoom levels (200%-500%). I did not observe any layout shifts or issues, and the site behaved as expected at all breakpoints. I used Silktide and manual tabbing to check my focus order. Silktide verified that the computer was reading the focus order correctly, and manual tabbing showed me that the focus commands were still working. To test my user preference, I changed my contrast settings in Firefox. To test my fallback condition, I wrote a fallback condition to replace display grid, and then toggled display: grid off in Firefox. The fallback condition affected the content and prevented the layout from breaking totally. I added a "custom" contrast preference and tested this by switching my settings to prefer high-contrast. My website successfully adjusted, displaying stripped, black and white content that was still legible even without color.
+I tested my website at 200-450px width, 450-750px width, and 750-1080px width, and at various zoom levels (200%-500%). I did not observe any layout shifts or issues, and the site behaved as expected at all breakpoints. I used Silktide and manual tabbing to check my focus order. Silktide verified that the computer was reading the focus order correctly, and manual tabbing showed me that the focus commands were still working. To test my fallback condition, I wrote a fallback condition to replace display grid, and then toggled display: grid off in Firefox. The fallback condition affected the content and prevented the layout from breaking totally. I added a "custom" contrast preference and tested this by switching my settings to prefer high-contrast. My website successfully adjusted, displaying stripped, black and white content that was still legible even without color. 
 
 ## Media/Typography Evidence (Module 4: Media and Typography Optimization Build)
 ### Optimization Notes
@@ -186,7 +186,7 @@ The only fallback links I have are font fallbacks. I tested my font fallbacks by
  + While I was performing this test, I realized that, while my fallbacks are working, there is something wrong with my @font-face property, because my fallback fonts are appearing instead of my chosen fonts      across all four pages. 
 
 ### Screen reader or accessibility-tree sampling: 
-I performed screen reader sampling on my Work Page, because I want all users to be able to understand and comprehend my work. I used Silktide to listen to the pages captions. I found that the screen reader only reads my first figure's fig caption, and then does not read the rest of the image captions, because they have all the same text. I would prefer the screen reader to read my alt text instead, so that even users with screen readers can have a clear idea of what the image in my figure looks like.
+I performed screen reader sampling on my Work Page, because I want all users to be able to understand and comprehend my work. I used Silktide to listen to the pages captions. I found that the screen reader only reads my first figure's figcaption, and then does not read the rest of the image captions, because they have all the same text. I would prefer the screen reader to read my alt text instead, so that even users with screen readers can have a clear idea of what the image in my figure looks like.
 
 The limits of this sample is that my figcaptions currently contain filler text, so this does not accurately reflect the typical function of the website, and also that Silktide is one screen reader. Another screen reader or screen reading software might read this page differently, or it might encounter unexpected issues.
 
@@ -229,15 +229,15 @@ I opened all of my external links in both Firefox and Chrome to ensure that they
 + One of my work page image links (the magazine photo) was broken.
 
 ## Responsive regression checks
-To test my site's responsiveness, I checked it at different widths in Firefox and Chrome. My breakpoints (revised since the planning package) are 400px, 750px, and 1080px. I chose these new breakpoints because they are small, medium, and large, and screens smaller than 400px width are unlikely to be used in this context as the portfolio images become too small to be viewed properly.
+To test my site's responsiveness, I checked it at different widths in Firefox and Chrome. My breakpoints (revised since the planning package) are 400px, 750px, and 1080px. I chose these new breakpoints because they are small, medium, and large, and screens smaller than 400px width are unlikely to be used in this context as the portfolio images become too small to be viewed properly. I tested my site at variety of zoom levels (from 200%-500%).
 
-My website remains fluid and responsive throughout these breakpoints, even after multiple modifications to the CSS.
+My website remains fluid and responsive throughout these breakpoints and zoom tests, even after multiple modifications to the CSS.
 
 ## Accessibility spot checks
-To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose. In addition I reviewed my outline using WC3 Validator to observe my heading structure.
+To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose, using WC3 Validator to observe my heading outline.
 
  + While reading my alt text with the screen reader, I realized that some of my alt text on my work page was not specific enough, and that users lacked context for the image links on my work page.
- + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope. These were: having a fixed position for the contact button, and ensuring that the nav and my <figcaptions> could not be visually confused for a heading. I reviewed the contents of these areas and concluded that, because of their position on the page, it is unlikely that this will happen. In addition, my contact button remains in the same place across pages, and in the same relative position across breakpoints. 
+ + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope. These were: having a fixed position for the contact button, and ensuring that the nav and my figcaptions could not be visually confused for a heading. I reviewed the contents of these areas and concluded that, because of their position on the page, it is unlikely that this will happen. In addition, my contact button remains in the same place across pages, and in the same relative position across breakpoints. 
 
 ## Performance diagnostic
 I ran a performance check in Lighthouse. My pages all scored 100%, except for my index page, which scored 99%. No layout shift issues were detected.
@@ -267,6 +267,7 @@ In addition, I used Schema.org and the Google Rich Results test to verify that m
 
 ## What I Fixed
 + I changed the alt text on my expressive typography. Instead of just putting, "This is a graphic representation of the word smear/near/prickly/warped" I added a more specific description, incorporating the fact that it was black text on a white background.
++ I added an h2 to my work page, giving users instructions on how to navigate the image links
 + I changed the explicit image dimensions on the images on my index page and my work page to reduce download size. I made them slightly smaller, to match more closely with the responsive sizes, however a retest showed that this did not remediate the error. I am deferring this issue, as I would prefer to keep the current quality of my images and not have to resort to compressing them.
 + I fixed the broken image link on my work page.
 
@@ -296,4 +297,4 @@ I did not use AI to complete this portion of the assignment.
 ## AI DISCLOSURE FOR FINAL DELIVERABLE
 I used AI to perform a final troubleshooting check to ensure that I had not missed any outstanding errors, best practices, or assignment components.
 
-No additional errors were suggested, though some "corrections" appeared. These corrections were out of scope and reached beyond the contents of this course, so I decided not to address them, except for the note that margin-block and margin-inline did not take 0 auto as a value. I checked this in the MDN (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/margin-block) and noted that 0 auto fails in the MDN sandbox and is not listed as an option for margin-block and other similar properties. So, I switched my body property to margin instead.
+No additional errors were found, though some "corrections" appeared. These corrections were out of scope and reached beyond the contents of this course, so I decided not to address them, except for a note that margin-block and margin-inline did not take 0 auto as a value. I checked this in the MDN (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/margin-block) and noted that 0 auto fails in the MDN sandbox and is not listed as an option for margin-block and other similar properties. So, I switched back to margin: 0 auto in my body instead.

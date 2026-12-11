@@ -211,24 +211,40 @@ Native HTML (spelling errors across all pages due to filler text, which will be 
 
 # Release evidence: 
 ## Validation
-## broken-link checks, 
-## responsive regression checks,
-## accessibility spot checks, 
-## performance diagnostic, 
-## compatibility notes, 
-## and known limitations.
+I validated my HTML and CSS Files using WC3 Validation. All four of my files were valid.
+## Broken-link checks
+I opened all of my external links in both Firefox and Chrome to ensure that they were linked correctly. This included clicking on my images, opening my flipbook, e-mail and contact links, and navigating my website using the nav links. I found no errors.
+## Responsive regression checks
+To test my site's responsiveness, I checked it at different widths in Firefox and Chrome. My breakpoints (revised since the planning package) are 400px, 750px, and 1080px. I chose these new breakpoints because they are small, medium, and large, and screens smaller than 400px width are unlikely to be used in this context as the portfolio images become too small to be viewed properly.
+
+My website remains fluid and responsive throughout these breakpoints, even after multiple modifications to the CSS.
+
+## Accessibility spot checks
+To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose. In addition I reviewed my hierarchy using WC3 Validator to observe my heading structure. I found no errors.
+
+## Performance diagnostic
+I ran a performance check in Lighthouse.
+
+## Compatibility notes 
+
+## Known limitations
 
 # Technical defense: 
 I built a portfolio website so that potential employers and clients could view my work and learn about me. The purpose of this site is so that potential employers and clients have access to my work and my resume, and to demonstrate my abilities so that I can get hired. This site fits that audience and task because it contains an about me section on the "home" page, a "work" page that displays examples of my work and describes what tools I used to make them, a "resume" page that allows users to read a brief version of my resume, and a "contact" page that allows users to get in touch with me through professional channels. 
 
 ## What I Tested
+I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I validated my HTML and CSS. None of these tests resulted in any errors. My HTML and CSS are valid. 
+
+In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. My structured data was missing two optional attribution tags, which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
 
 ## What I Fixed
 
 ## Limitations
+The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.) 
+Another limitation I would like to address is 
 
 # AI disclosure: document meaningful AI use, what you accepted/rejected, and how you verified final work.
-I used AI occasionally throughout this course, mainly to "check my work" and ensure that I was meeting assignment requirements. Below are my module-specific disclosures.
+I used AI on one deliverable during this course,  to "check my work" and ensure that I was meeting assignment requirements. Below are my module-specific disclosures.
 
 ## (Module 2: CSS Architecture Package)
 I used AI to check for missing states, only after all of my work was complete. It told me that I was missing the component-specific token, that I had weak utilities, and that I needed a more specific print statement than just changing the background color to white. I checked example print statements on the MDN, and then changed my print statement to include more elements, similar to the examples that I found there. I used the MDN to research print statement components, such as break-inside. I also reviewed information about utility states in the lectures and the MDN. I then re-examined my utilities, and created two new utility states that are more specific after considering my website's needs. For the component-specific token, I added a special flex property inside my contact mode class. (Even though I searched up about component-specific tokens on the MDN, I did not understand that they were supposed to go _inside_ the components they were targeting until received instructor feedback.)
@@ -248,3 +264,4 @@ I did not use AI to complete this portion of the assignment.
 ## AI DISCLOSURE FOR FINAL DELIVERABLE
 I used AI to perform a final troubleshooting check to ensure that I had not missed any outstanding errors, best practices, or assignment components.
 
+No additional errors were suggested, though some "corrections appeared." These corrections were out of scope and reached beyond the contents of this course, so I decided not to address them.

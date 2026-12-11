@@ -235,9 +235,10 @@ I built a portfolio website so that potential employers and clients could view m
 ## What I Tested
 I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I validated my HTML and CSS. None of these tests resulted in any errors. My HTML and CSS are valid. 
 
-In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. My structured data was missing two optional attribution tags, which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
+In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. According to Google Rich Results, my structured data was missing two optional fields (license and acquireLicensePage), which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
 
 ## What I Fixed
+
 
 ## Limitations
 The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.) 

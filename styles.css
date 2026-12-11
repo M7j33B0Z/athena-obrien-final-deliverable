@@ -385,6 +385,11 @@
 
     }
 
+    figure a:focus {
+        outline: 4px solid red;
+        
+    }
+
     a:focus {
         outline: var(--on-focus);
 

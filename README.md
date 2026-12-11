@@ -254,7 +254,7 @@ I tested my website for a variety of issues. In addition to completing the perfo
 In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. According to Google Rich Results, my structured data was missing two optional fields (license and acquireLicensePage), which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
 
 ## What I Fixed
-+ I made changed the alt text on my expressive typography. Instead of just putting, "This is a graphic representation of the word smear/near/prickly/warped" I added a more specific description, incorporating the fact that it was black text on a white background.
++ I changed the alt text on my expressive typography. Instead of just putting, "This is a graphic representation of the word smear/near/prickly/warped" I added a more specific description, incorporating the fact that it was black text on a white background.
 + I changed the explicit image dimensions on the images on my index page and my work page to reduce download size. I made them slightly smaller, to match more closely with the responsive sizes.
 + I fixed the broken image link on my work page.
 

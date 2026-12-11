@@ -63,8 +63,7 @@
 
 @layer base {
     body {
-        margin-inline: 0 auto;
-        margin-block: 0 auto;
+        margin: 0 auto;
         background-color: var(--background-color);
 
     }

@@ -237,10 +237,10 @@ My website remains fluid and responsive throughout these breakpoints, even after
 To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose. In addition I reviewed my outline using WC3 Validator to observe my heading structure.
 
  + While reading my alt text with the screen reader, I realized that some of my alt text on my work page was not specific enough, and that users lacked context for the image links on my work page.
- + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope.
+ + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope. These were: having a fixed position for the contact button, and ensuring that the nav and my <figcaptions> could not be visually confused for a heading. I reviewed the contents of these areas and concluded that, because of their position on the page, it is unlikely that this will happen. In addition, my contact button remains in the same place across pages, and in the same relative position across breakpoints. 
 
 ## Performance diagnostic
-I ran a performance check in Lighthouse. My pages all scored 100%, except for my index page, which scored 99%. 
+I ran a performance check in Lighthouse. My pages all scored 100%, except for my index page, which scored 99%. No layout shift issues were detected.
 
 ### Findings
 + Index Page - One instance of "This image file is larger than it needs to be for its displayed dimensions. Use responsive images to reduce the image download size."
@@ -249,6 +249,7 @@ I ran a performance check in Lighthouse. My pages all scored 100%, except for my
 + Contact Page - N/A
 
 ## Compatibility notes 
+My site does not include any elements that have compatibility issues. It appeared consistent across both browsers that I tested it in.
 
 ## Known limitations
 + The remaining limitation of my site is that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.)  

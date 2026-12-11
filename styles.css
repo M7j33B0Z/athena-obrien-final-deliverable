@@ -182,7 +182,7 @@
       margin-inline: auto;
     }
 
-    .contact-grid, .work-grid {
+  /* .contact-grid, .work-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(25rem, 100%), 1fr));
         gap: clamp(1rem, 2.5vw, 36rem);
@@ -197,9 +197,9 @@
         gap: clamp(1rem, 2.5vw, 36rem);
 
 
-     }
-
+     } */
 }
+
 
 @layer components {
    img {
@@ -257,10 +257,6 @@
     
     }
 
-    .work-grid picture {
-      display: block;
-    
-    }
 
     .work-grid figure img {
       inline-size: 100%;
@@ -270,7 +266,6 @@
     }
 
     .work-grid a {
-        border: none;
         background-color: transparent;
     }
 
@@ -440,8 +435,9 @@
     display: flex;
     flex-flow: column-reverse;
     gap: clamp(var(--more-space), var(--more-space), var(--more-space));
- 
+   
   }
+
 }
 
 /*media queries print*/

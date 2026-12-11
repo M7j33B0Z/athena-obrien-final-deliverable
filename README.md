@@ -220,7 +220,10 @@ To test my site's responsiveness, I checked it at different widths in Firefox an
 My website remains fluid and responsive throughout these breakpoints, even after multiple modifications to the CSS.
 
 ## Accessibility spot checks
-To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose. In addition I reviewed my hierarchy using WC3 Validator to observe my heading structure. I found no errors.
+To test my site's accessibility, I performed a series of tests in Silktide, including the broad accessibility check, a contrast check, and a screen reader test. I had the screen reader read each page to me and looked at where Silktide labelled landmarks. I then repeated my manual tests from the Module 5 Deliverable. I checked that all of my images had alt text, that my pages were titled correctly, and used my keyboard to manually navigate the website using tab, shift, and enter. During this process, I observed focus and active states, and checked for keyboard traps. I also manually checked my headings and image purpose. In addition I reviewed my outline using WC3 Validator to observe my heading structure.
+
+ + While reading my alt text with the screen reader, I realized that some of my alt text on my work page was not specific enough, and that users lacked context for the image links on my work page.
+ + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope.
 
 ## Performance diagnostic
 I ran a performance check in Lighthouse.

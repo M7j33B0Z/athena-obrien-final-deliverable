@@ -226,11 +226,11 @@ To test my site's accessibility, I performed a series of tests in Silktide, incl
  + I also observed and deferred some accessibility notes from Silktide that were categorized as warnings, as they were outside of the project scope.
 
 ## Performance diagnostic
-I ran a performance check in Lighthouse. 
+I ran a performance check in Lighthouse. My pages all scored 100%, except for my index page, which scored 99%. 
 
 ### Findings
-+ Index Page -
-+ Work Page -
++ Index Page - One instance of "This image file is larger than it needs to be for its displayed dimensions. Use responsive images to reduce the image download size."
++ Work Page - Multiple instances of "This image file is larger than it needs to be for its displayed dimensions. Use responsive images to reduce the image download size."
 + Resume Page - N/A
 + Contact Page - N/A
 
@@ -242,12 +242,12 @@ I ran a performance check in Lighthouse.
 I built a portfolio website so that potential employers and clients could view my work and learn about me. The purpose of this site is so that potential employers and clients have access to my work and my resume, and to demonstrate my abilities so that I can get hired. This site fits that audience and task because it contains an about me section on the "home" page, a "work" page that displays examples of my work and describes what tools I used to make them, a "resume" page that allows users to read a brief version of my resume, and a "contact" page that allows users to get in touch with me through professional channels. 
 
 ## What I Tested
-I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I validated my HTML and CSS. My HTML and CSS are valid.
+I tested my website for a variety of issues. In addition to completing the performance diagnostics and accessibility checks in Lighthouse and Silktide respectively, I assessed my website manually, ensuring that it met basic standards such as not having keyboard traps, repeating my tests from module 5. I tested my site at three breakpoints and a range of zoom options. (400px, 750px, and 1080px and 200% - 500% respectively). I validated my HTML and CSS. My HTML and CSS are valid.
 
 In addition, I used Schema.org and the Google Rich Results test to verify that my structured data was working properly, and manually reviewed my metadata, comparing it to the example metadata on the Open Graph Protocol website. According to Google Rich Results, my structured data was missing two optional fields (license and acquireLicensePage), which I purposefully left out as all of my images are my own. (Except for the SVGs, but I did not add structured data to them.)
 
 ## What I Fixed
-
++ 
 
 ## Limitations
 The remaining limitation of my site are that it cannot be viewed at a width lower than 400px. (Adding more breakpoints was out of scope.) 
